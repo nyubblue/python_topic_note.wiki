@@ -29,3 +29,10 @@ float_val = 1/2
 9. string utils:
 str = "abcdekkfks"
 int_count = a.count("k")
+
+10. S-string
+val = "283828"
+print("Number is {val}.")
+<< Number is 283828.
+
+
