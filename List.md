@@ -9,3 +9,6 @@ lst1 = ["a", "b"]
 lst2 = ["c", "d"]
 lst3 = [lst1, lst2]
 => lst3 = ["a", "b", "c", "d"]
+
+3. add a element =>
+lst.append("abc")
