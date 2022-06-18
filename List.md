@@ -1,0 +1,11 @@
+1. List has index 1 to (length-1) and -1 to -(length-1) =>
+lst = ["a", "b", "c" ]
+lst[0] => a
+lst[-1] => c
+lst[-2] => b
+
+2. nested list =>
+lst1 = ["a", "b"]
+lst2 = ["c", "d"]
+lst3 = [lst1, lst2]
+=> lst3 = ["a", "b", "c", "d"]
