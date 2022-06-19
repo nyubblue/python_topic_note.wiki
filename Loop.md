@@ -4,4 +4,7 @@ for idx in list:
    print(idx)
    print(idx++)
 
-2.
+2. for range with range() function =>
+for number in range(a, b):
+   print(number)
+
