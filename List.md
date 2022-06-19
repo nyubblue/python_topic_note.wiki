@@ -12,3 +12,8 @@ lst3 = [lst1, lst2]
 
 3. add a element =>
 lst.append("abc")
+
+
+4. Hàm random.shuffle() trong Python sắp xếp các item trong list một cách ngẫu nhiên.
+lst = ["a", "b", "c"]
+random.shuffle(lst) => lst = ["c", "a", "b"]
