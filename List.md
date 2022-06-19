@@ -17,3 +17,7 @@ lst.append("abc")
 4. Hàm random.shuffle() trong Python sắp xếp các item trong list một cách ngẫu nhiên.
 lst = ["a", "b", "c"]
 random.shuffle(lst) => lst = ["c", "a", "b"]
+
+5. Hàm choice() trong Python trả về một item ngẫu nhiên trong một list, tuple, hoặc một string.
+import random
+elem = random.choice(seq)
