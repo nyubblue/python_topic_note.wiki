@@ -8,3 +8,7 @@ for idx in list:
 for number in range(a, b):
    print(number)
 
+3. while =>
+while true:
+   print("run infinity")
+
