@@ -21,3 +21,4 @@ random.shuffle(lst) => lst = ["c", "a", "b"]
 5. Hàm choice() trong Python trả về một item ngẫu nhiên trong một list, tuple, hoặc một string.
 import random
 elem = random.choice(seq)
+seq: Đây có thể là một list, tuple, hoặc string ...
