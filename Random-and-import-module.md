@@ -15,3 +15,8 @@ random_float_custom = random.random()*5
 >import my_module
 >print(my_module.pi)
 
+4. random.choice() : choose randomly a elemnt  =>
+lst = ["a", "b", "c" ]
+str = random.choice(lst)
+
+
