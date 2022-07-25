@@ -32,3 +32,28 @@ ex2:
 `word_list = {item:len(item) for item in items}`
 `print(word_list)`
 
+3. Dictionary Comprehension (key: value)
+
+**new_dic_obj = {new_key: new_value for (key, value) in old_object.items() }**
+
+**with new_key can be key or a new name, and value can be value or a new name that generated from value
+
+
+`weather_c = {`
+    `"Monday": 12,`
+    `"Tuesday": 14,`
+    `"Wednesday": 15,`
+    `"Thursday": 14,`
+    `"Friday": 21,`
+    `"Saturday": 22,`
+    `"Sunday": 24,`
+`}`
+
+`weather_f = {day:(temp_c*9/5 + 32) for (day, temp_c) in weather_c.items()}`
+
+`print(weather_f)`
+
+Ket qua: 
+
+{'Monday': 53.6, 'Tuesday': 57.2, 'Wednesday': 59.0, 'Thursday': 57.2, 'Friday': 69.8, 'Saturday': 71.6, 'Sunday': 75.2}
+
