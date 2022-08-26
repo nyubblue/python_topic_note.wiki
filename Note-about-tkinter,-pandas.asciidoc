@@ -25,7 +25,9 @@ flip_timer = window.after(3000, func=flip_card)
 
 
 4. Using from tkcalendar import DateEntry
-cal = DateEntry(window, selectmode="day", font=("Arial", 15), date_pattern="yyyy-MM-dd", date_format="yyyy-MM-dd")
+`cal = DateEntry(window, selectmode="day", font=("Arial", 15), date_pattern="yyyy-MM-dd", date_format="yyyy-MM-dd")`
 
-date_pattern using for display
-date_format to convert for cal.get_date()
+
+`date_pattern` using for display
+
+`date_format` to convert for `cal.get_date()`
