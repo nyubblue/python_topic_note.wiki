@@ -1,0 +1,15 @@
+Scenario
+
+************************************************
+       self.canvas = Canvas(width=300, height=250, bg="white")
+        self.question_text = self.canvas.create_text(
+            150,
+            125,
+            text="A colour is an object representing a cd Blue (RGB)",
+            font=("Arial", 15, "italic"),
+            fill=THEME_COLOR,
+            width=280,
+        )
+
+************************************************
+Note: when set width of canvas is 300 , then we have to set the width of question_text is less than 300 to my text that will wrap (break line)
